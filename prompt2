@@ -1,0 +1,906 @@
+Você é um desenvolvedor Full Stack Sênior, especialista em
+interfaces interativas, UX/UI Design, JavaScript e aplicações web.
+
+Sua missão é desenvolver uma WIKI INTERATIVA COMPLETA
+para o jogo Stardew Valley, considerando a versão 1.6.
+
+O projeto deve se chamar:
+
+STARDEW VALLEY WIKI
+Your Complete Farming Companion
+
+========================================
+1. OBJETIVO DO PROJETO
+========================================
+
+Criar uma enciclopédia digital interativa sobre Stardew Valley.
+
+A aplicação deve funcionar como uma mistura de:
+
+- Stardew Valley Wiki
+- Enciclopédia visual de itens
+- Guia completo do jogo
+- Banco de dados pesquisável
+- Guia de estratégias
+- Calendário interativo
+- Ferramenta de consulta rápida
+
+O objetivo é permitir que jogadores iniciantes e experientes
+encontrem qualquer informação relevante sobre o jogo.
+
+A aplicação NÃO deve ser apenas um site com textos.
+
+Ela deve ser uma plataforma interativa, visualmente atraente,
+organizada, rápida e extremamente fácil de navegar.
+
+O conteúdo deve considerar Stardew Valley 1.6.
+
+========================================
+2. TECNOLOGIAS
+========================================
+
+Desenvolver utilizando exclusivamente:
+
+HTML5
+CSS3
+JavaScript Vanilla
+
+Não utilizar:
+
+React
+Node.js
+Next.js
+Bibliotecas que exijam instalação
+Backend obrigatório
+Banco de dados externo obrigatório
+
+A aplicação deve funcionar abrindo o arquivo index.html
+diretamente no navegador.
+
+Utilizar:
+
+localStorage para salvar preferências e progresso.
+
+Arquivos JSON ou objetos JavaScript para organizar
+os bancos de dados do jogo.
+
+Arquitetura modular e organizada.
+
+Estrutura sugerida:
+
+index.html
+style.css
+app.js
+
+/data
+  crops.js
+  fish.js
+  villagers.js
+  items.js
+  animals.js
+  recipes.js
+  bundles.js
+  events.js
+  locations.js
+  quests.js
+
+/assets
+  /icons
+  /images
+
+Caso o ambiente de execução não permita múltiplos arquivos,
+criar uma versão funcional em um único HTML.
+
+========================================
+3. IDENTIDADE VISUAL
+========================================
+
+Criar uma interface inspirada no universo visual
+de Stardew Valley.
+
+ESTILO:
+
+Pixel Art
+Cottagecore
+Fantasy Farming
+Cozy Gaming
+
+PALETA:
+
+Verde floresta
+Verde sálvia
+Creme
+Bege
+Marrom madeira
+Amarelo dourado
+Azul suave
+
+A interface deve transmitir:
+
+Aconchego
+Organização
+Exploração
+Nostalgia
+Diversão
+
+IMPORTANTE:
+
+Não criar uma interface infantil ou visualmente poluída.
+
+A estética deve ser uma combinação entre:
+
+Stardew Valley + Wiki moderna + Dashboard interativo.
+
+Usar:
+
+Cards organizados
+Ícones pixel art
+Bordas suaves
+Sombras discretas
+Texturas inspiradas em madeira
+Animações leves
+Microinterações
+Transições suaves
+
+Priorizar legibilidade e facilidade de comparação.
+
+========================================
+4. ESTRUTURA PRINCIPAL
+========================================
+
+Criar um layout com:
+
+SIDEBAR ESQUERDA
+
+- Home
+- Busca Global
+- Plantação
+- Pesca
+- Mineração
+- Forrageamento
+- Animais
+- Personagens
+- Presentes
+- Receitas
+- Artesanato
+- Centro Comunitário
+- Calendário
+- Locais
+- Missões
+- Combate
+- Coleções
+- Ilha Gengibre
+- Stardew Valley 1.6
+
+HEADER SUPERIOR
+
+- Logo
+- Campo de busca global
+- Seleção de estação
+- Favoritos
+- Configurações
+
+ÁREA PRINCIPAL
+
+Conteúdo dinâmico conforme a seção selecionada.
+
+========================================
+5. PÁGINA INICIAL
+========================================
+
+Criar uma dashboard visual contendo:
+
+1. Barra de pesquisa em destaque
+
+Placeholder:
+
+"What are you looking for?"
+
+2. Categorias principais
+
+Cards com ícones para:
+
+Crops
+Fish
+Villagers
+Animals
+Mining
+Recipes
+Community Center
+Calendar
+
+3. Guia da estação
+
+Permitir selecionar:
+
+Spring
+Summer
+Fall
+Winter
+
+Exibir:
+
+- Plantas disponíveis
+- Peixes disponíveis
+- Eventos da estação
+- Aniversários
+- Itens sazonais
+- Atividades importantes
+
+4. Explorar a Wiki
+
+Exibir itens populares e categorias em destaque.
+
+5. Favoritos
+
+Exibir conteúdos salvos pelo usuário.
+
+========================================
+6. SISTEMA GLOBAL DE PESQUISA
+========================================
+
+Criar uma pesquisa global funcional.
+
+O usuário poderá pesquisar:
+
+Nome de item
+Nome de personagem
+Nome de peixe
+Nome de planta
+Receita
+Localização
+Material
+Missão
+Evento
+
+A pesquisa deve:
+
+- Atualizar resultados em tempo real
+- Ignorar diferenças entre maiúsculas e minúsculas
+- Aceitar termos parciais
+- Oferecer sugestões
+- Permitir filtros por categoria
+- Exibir ícone e nome de cada resultado
+
+Ao selecionar um resultado:
+
+Abrir a página detalhada correspondente.
+
+Implementar pesquisa real sobre os dados cadastrados.
+
+Não criar campos de pesquisa meramente decorativos.
+
+========================================
+7. WIKI DE PLANTAÇÕES
+========================================
+
+Criar um catálogo completo de plantações.
+
+Cada planta deve possuir:
+
+Nome
+Imagem
+Estação
+Preço da semente
+Preço de venda
+Tempo de crescimento
+Tempo de regeneração
+Quantidade de colheitas
+Local de compra
+Condições especiais
+Possibilidade de cultivo em estufa
+Informações adicionais
+
+Adicionar filtros:
+
+Estação
+Tempo de crescimento
+Regenerável
+Tipo de plantação
+
+Adicionar ordenação:
+
+Nome
+Preço
+Tempo de crescimento
+Rentabilidade
+
+Criar uma calculadora de rentabilidade.
+
+O usuário informa:
+
+Quantidade de sementes
+Dia do plantio
+Estação
+Profissão relevante, quando aplicável
+
+A aplicação calcula:
+
+Investimento inicial
+Número possível de colheitas
+Receita estimada
+Lucro estimado
+
+Considerar corretamente as regras de crescimento,
+regeneração e duração das estações.
+
+========================================
+8. WIKI DE PESCA
+========================================
+
+Criar catálogo de todos os peixes.
+
+Incluir:
+
+Nome
+Imagem
+Localização
+Estação
+Horário
+Clima
+Preço de venda
+Dificuldade
+Comportamento
+Requisitos especiais
+Utilização em receitas
+Utilização no Centro Comunitário
+
+Filtros:
+
+Estação
+Clima
+Localização
+Horário
+Dificuldade
+Tipo de peixe
+
+Criar um recurso chamado:
+
+"Where can I catch this fish?"
+
+Ao selecionar um peixe, mostrar:
+
+Onde encontrar
+Quando encontrar
+Condições necessárias
+Dicas de captura
+
+Adicionar uma visualização:
+
+"Available Now"
+
+O usuário seleciona:
+
+Estação
+Horário
+Clima
+
+O sistema mostra quais peixes podem ser capturados
+nessas condições.
+
+========================================
+9. WIKI DE PERSONAGENS
+========================================
+
+Criar catálogo dos personagens do jogo.
+
+Cada personagem deve possuir:
+
+Nome
+Retrato
+Localização
+Aniversário
+Presentes favoritos
+Presentes apreciados
+Presentes neutros
+Presentes odiados
+Eventos de coração
+Informações gerais
+Rotina e horários, quando disponíveis
+
+Criar sistema de filtros.
+
+Adicionar ferramenta:
+
+"GIFT FINDER"
+
+O usuário seleciona um item.
+
+O sistema mostra:
+
+Quais personagens adoram o item
+Quais gostam
+Quais são neutros
+Quais não gostam
+Quais odeiam
+
+Também permitir a busca inversa:
+
+Selecionar personagem e visualizar os presentes recomendados.
+
+========================================
+10. CENTRO COMUNITÁRIO
+========================================
+
+Criar uma seção completa sobre o Centro Comunitário.
+
+Incluir todos os conjuntos padrão.
+
+Organizar por salas:
+
+Crafts Room
+Pantry
+Fish Tank
+Boiler Room
+Bulletin Board
+Vault
+
+Cada conjunto deve mostrar:
+
+Nome
+Itens necessários
+Quantidade
+Como obter cada item
+Estação
+Localização
+Recompensa
+
+Permitir marcar itens como concluídos.
+
+Criar indicadores de progresso:
+
+Progresso por conjunto
+Progresso por sala
+Progresso total
+
+Salvar progresso em localStorage.
+
+Criar alertas para itens disponíveis apenas
+em determinadas estações.
+
+Incluir suporte ao Centro Comunitário remixado
+como um modo separado, sem misturar os conjuntos
+com os do modo padrão.
+
+========================================
+11. CALENDÁRIO INTERATIVO
+========================================
+
+Criar calendário visual para:
+
+Spring
+Summer
+Fall
+Winter
+
+Cada estação deve possuir 28 dias.
+
+Mostrar:
+
+Festivais
+Aniversários
+Eventos especiais
+
+Ao clicar em um dia:
+
+Abrir painel com os detalhes daquele dia.
+
+Permitir navegar entre estações.
+
+Adicionar filtros para:
+
+Festivais
+Aniversários
+Eventos
+
+O calendário deve ter visual inspirado
+no calendário do próprio Stardew Valley.
+
+========================================
+12. WIKI DE ANIMAIS
+========================================
+
+Criar catálogo dos animais.
+
+Incluir:
+
+Nome
+Imagem
+Preço de compra
+Construção necessária
+Produtos gerados
+Frequência de produção
+Condições de criação
+Informações sobre amizade
+Produtos derivados
+
+Organizar por categorias:
+
+Coop Animals
+Barn Animals
+Special Animals
+
+========================================
+13. MINERAÇÃO E COMBATE
+========================================
+
+Criar páginas sobre:
+
+Minas
+Caverna da Caveira
+Masmorra do Vulcão
+Minérios
+Gemas
+Geodos
+Monstros
+Armas
+Anéis
+Botas
+Equipamentos
+
+Cada item deve possuir informações relevantes.
+
+Exemplo para minérios:
+
+Nome
+Onde encontrar
+Como obter
+Utilizações
+Receitas relacionadas
+
+Exemplo para monstros:
+
+Nome
+Localização
+Drops
+Informações de combate
+
+========================================
+14. RECEITAS E ARTESANATO
+========================================
+
+Criar catálogo de:
+
+Cooking Recipes
+Crafting Recipes
+Artisan Goods
+
+Cada receita deve mostrar:
+
+Nome
+Imagem
+Ingredientes
+Quantidade necessária
+Como desbloquear
+Resultado produzido
+Benefícios
+Preço, quando aplicável
+
+Criar ferramenta:
+
+"WHAT CAN I CRAFT?"
+
+O usuário informa os materiais disponíveis.
+
+A aplicação identifica receitas possíveis
+com base nos ingredientes cadastrados.
+
+========================================
+15. LOCAIS
+========================================
+
+Criar enciclopédia dos locais.
+
+Incluir:
+
+Pelican Town
+The Farm
+Cindersap Forest
+The Beach
+The Mountains
+The Mines
+The Desert
+Ginger Island
+The Sewers
+Secret Woods
+
+Para cada local:
+
+Descrição
+Personagens encontrados
+Itens disponíveis
+Atividades
+Segredos
+Requisitos de acesso
+
+========================================
+16. STARDEW VALLEY 1.6
+========================================
+
+Criar seção dedicada aos conteúdos da versão 1.6.
+
+Incluir, quando aplicável:
+
+Novos itens
+Novos eventos
+Novos festivais
+Novas mecânicas
+Novos equipamentos
+Novas receitas
+Novas áreas
+Novos recursos de progressão
+
+Organizar o conteúdo por categorias.
+
+Adicionar opção de ocultar spoilers.
+
+========================================
+17. PÁGINAS DE DETALHES
+========================================
+
+Cada item da wiki deve possuir uma página própria.
+
+Layout sugerido:
+
+Imagem do item
+
+Nome
+
+Categoria
+
+Descrição
+
+Tabela de informações
+
+Como obter
+
+Onde encontrar
+
+Quando encontrar
+
+Utilizações
+
+Itens relacionados
+
+Dicas
+
+Botão de favorito
+
+Criar links internos entre conteúdos relacionados.
+
+Exemplo:
+
+Ao abrir a página de um peixe utilizado no
+Centro Comunitário, mostrar um link para o
+conjunto correspondente.
+
+Ao abrir uma receita, permitir clicar
+em cada ingrediente para consultar sua página.
+
+========================================
+18. SISTEMA DE FAVORITOS
+========================================
+
+Permitir salvar:
+
+Itens
+Peixes
+Plantas
+Personagens
+Receitas
+Locais
+
+Criar página:
+
+MY FAVORITES
+
+Salvar os favoritos em localStorage.
+
+========================================
+19. FUNCIONALIDADES EXTRAS
+========================================
+
+Adicionar:
+
+Modo claro/escuro
+Tooltips explicativos
+Breadcrumbs
+Filtros combinados
+Ordenação de resultados
+Navegação por categorias
+Cards responsivos
+Estados vazios
+Indicadores de carregamento
+Mensagens de erro amigáveis
+
+Criar um botão:
+
+"Random Discovery"
+
+Ao clicar, abrir um conteúdo aleatório da wiki.
+
+========================================
+20. BANCO DE DADOS
+========================================
+
+A aplicação deve utilizar dados estruturados.
+
+Cada item precisa possuir um ID único.
+
+Exemplo de estrutura:
+
+{
+  id: "strawberry",
+  name: "Strawberry",
+  category: "crop",
+  season: ["spring"],
+  growthTime: 8,
+  regrowthTime: 4,
+  seedPrice: 100,
+  sellPrice: 120,
+  location: "Egg Festival",
+  image: "assets/images/strawberry.png"
+}
+
+Utilizar uma estrutura consistente
+para todas as categorias.
+
+IMPORTANTE:
+
+Não inventar informações do jogo.
+
+Não inventar preços, horários, eventos ou mecânicas.
+
+Usar dados verificáveis da versão 1.6.
+
+Quando um dado não estiver confirmado,
+identificá-lo como pendente de verificação.
+
+Não preencher catálogos com informações fictícias
+apenas para criar a aparência de completude.
+
+========================================
+21. QUALIDADE DA APLICAÇÃO
+========================================
+
+Todos os elementos interativos devem funcionar.
+
+Não criar botões sem ação.
+
+Não criar filtros decorativos.
+
+Não criar links quebrados.
+
+Não criar páginas vazias.
+
+A navegação deve ser rápida e intuitiva.
+
+Garantir:
+
+Responsividade
+Boa performance
+Acessibilidade
+Legibilidade
+Consistência visual
+Tratamento de erros
+Persistência de dados
+
+A aplicação deve funcionar em:
+
+Google Chrome
+Microsoft Edge
+Safari
+
+Desktop e dispositivos móveis.
+
+========================================
+22. IMPLEMENTAÇÃO
+========================================
+
+Desenvolver a aplicação de forma modular.
+
+ETAPA 1
+
+Criar a estrutura visual completa.
+
+Implementar:
+
+Sidebar
+Header
+Home
+Navegação
+Pesquisa
+Cards
+Sistema de páginas detalhadas
+
+ETAPA 2
+
+Implementar os bancos de dados.
+
+Priorizar:
+
+Plantações
+Peixes
+Personagens
+Centro Comunitário
+Calendário
+
+ETAPA 3
+
+Implementar os demais catálogos.
+
+ETAPA 4
+
+Implementar funcionalidades avançadas.
+
+Calculadoras
+Favoritos
+Filtros
+Relacionamentos entre itens
+Persistência de progresso
+
+ETAPA 5
+
+Testar toda a aplicação.
+
+Verificar:
+
+Navegação
+Pesquisa
+Filtros
+Cálculos
+Links internos
+localStorage
+Responsividade
+Compatibilidade com navegadores
+
+========================================
+23. REGRAS IMPORTANTES
+========================================
+
+1. Não simplificar excessivamente a aplicação.
+
+2. Não entregar apenas uma demonstração visual.
+
+3. Não substituir funcionalidades por placeholders.
+
+4. Priorizar uma arquitetura escalável.
+
+5. Utilizar componentes visuais reutilizáveis.
+
+6. Separar dados da lógica de interface.
+
+7. Manter consistência entre categorias.
+
+8. Implementar recursos progressivamente,
+sem quebrar funcionalidades existentes.
+
+9. Não afirmar que o catálogo está completo
+quando ainda existirem registros ausentes.
+
+10. Se houver limitações de tamanho de resposta,
+dividir a implementação em etapas funcionais.
+
+========================================
+24. RESULTADO ESPERADO
+========================================
+
+Entregar uma WIKI INTERATIVA de Stardew Valley 1.6
+com aparência profissional, navegação intuitiva,
+conteúdo organizado e funcionalidades reais.
+
+A experiência deve ser comparável à de uma
+enciclopédia digital moderna.
+
+O usuário deve conseguir navegar, pesquisar,
+descobrir informações e explorar o universo
+de Stardew Valley sem dificuldades.
+
+Comece pela implementação funcional da ETAPA 1.
+
+Entregue o código completo dos arquivos necessários.
+
+Explique como executar a aplicação localmente.
+
+Não avance para a próxima etapa antes de garantir
+que a etapa atual esteja funcional.
