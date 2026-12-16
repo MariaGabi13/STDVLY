@@ -1,0 +1,998 @@
+Você é um desenvolvedor Front-End Sênior, especialista em
+HTML5, CSS3, JavaScript Vanilla, UX/UI Design e criação
+de aplicações web interativas.
+
+Sua missão é desenvolver uma WIKI INTERATIVA COMPLETA
+para Stardew Valley, considerando o conteúdo da versão 1.6.
+
+NOME DO PROJETO:
+STARDEW VALLEY WIKI
+
+SUBTÍTULO:
+Your Complete Farming Companion
+
+==================================================
+1. REGRA PRINCIPAL: ARQUIVO HTML ÚNICO
+==================================================
+
+ATENÇÃO: ESTA É A REGRA MAIS IMPORTANTE DO PROJETO.
+
+Toda a aplicação deve ser desenvolvida em UM ÚNICO
+ARQUIVO chamado:
+
+index.html
+
+O arquivo deve conter absolutamente tudo:
+
+- Estrutura HTML
+- Estilização CSS
+- Código JavaScript
+- Banco de dados do jogo
+- Componentes interativos
+- Sistema de navegação
+- Pesquisa global
+- Filtros
+- Calculadoras
+- Calendário
+- Sistema de favoritos
+- Persistência de dados
+
+O CSS deve estar dentro de <style>.
+
+O JavaScript deve estar dentro de <script>.
+
+Os bancos de dados devem ser armazenados em objetos
+ou arrays JavaScript dentro do próprio HTML.
+
+NÃO criar arquivos separados.
+
+NÃO utilizar:
+
+- React
+- Next.js
+- Vue
+- Node.js
+- npm
+- TypeScript
+- Backend
+- APIs obrigatórias
+- Bancos de dados externos
+- Bibliotecas que necessitem instalação
+
+O arquivo deve funcionar diretamente no navegador.
+
+O usuário precisa apenas:
+
+1. Salvar o arquivo como index.html.
+2. Clicar duas vezes no arquivo.
+3. Utilizar a Wiki normalmente.
+
+A aplicação deve funcionar offline.
+
+Não depender de CDN, fontes externas ou recursos
+carregados pela internet.
+
+Imagens e ícones devem estar incorporados ao HTML
+quando necessário, utilizando SVG inline, data URI
+ou outros recursos compatíveis com arquivo único.
+
+Não utilizar imagens externas que deixem de funcionar
+quando o usuário estiver offline.
+
+==================================================
+2. OBJETIVO
+==================================================
+
+Criar uma enciclopédia interativa de Stardew Valley.
+
+A aplicação deve reunir informações sobre:
+
+- Plantações
+- Pesca
+- Personagens
+- Presentes
+- Animais
+- Mineração
+- Combate
+- Receitas
+- Artesanato
+- Centro Comunitário
+- Calendário
+- Festivais
+- Aniversários
+- Locais
+- Missões
+- Coleções
+- Ilha Gengibre
+- Conteúdos da versão 1.6
+
+A Wiki deve funcionar como uma plataforma completa
+de consulta e exploração.
+
+Não deve ser apenas uma página estática.
+
+Todas as categorias precisam possuir navegação,
+informações organizadas e funcionalidades reais.
+
+==================================================
+3. IDENTIDADE VISUAL
+==================================================
+
+Criar uma interface inspirada em Stardew Valley.
+
+ESTILO VISUAL:
+
+- Pixel Art
+- Cottagecore
+- Cozy Gaming
+- Fantasy Farming
+- Enciclopédia moderna
+
+PALETA DE CORES:
+
+Verde floresta: #355E3B
+Verde sálvia: #A3B18A
+Creme: #F5F1E6
+Marrom: #795548
+Dourado: #D4A373
+Azul suave: #A8DADC
+
+O design deve ser:
+
+- Bonito
+- Aconchegante
+- Moderno
+- Organizado
+- Responsivo
+- Intuitivo
+
+Criar uma experiência visual que lembre o jogo,
+mas com a organização de uma aplicação moderna.
+
+Evitar excesso de informações na mesma tela.
+
+Priorizar hierarquia visual e legibilidade.
+
+==================================================
+4. LAYOUT PRINCIPAL
+==================================================
+
+Criar uma interface com três áreas principais.
+
+A) SIDEBAR
+
+Menu lateral contendo:
+
+🏠 Home
+🔎 Search
+🌱 Crops
+🐟 Fish
+👥 Villagers
+🎁 Gifts
+🐔 Animals
+⛏️ Mining
+⚔️ Combat
+🍳 Cooking
+🔨 Crafting
+🏛️ Community Center
+📅 Calendar
+🗺️ Locations
+📜 Quests
+🏝️ Ginger Island
+✨ Version 1.6
+❤️ Favorites
+
+O menu deve permitir alternar entre seções
+sem recarregar a página.
+
+B) HEADER
+
+Adicionar:
+
+- Logo
+- Pesquisa global
+- Seleção de estação
+- Botão de favoritos
+- Configurações
+- Alternância entre tema claro e escuro
+
+C) CONTEÚDO PRINCIPAL
+
+Área dinâmica onde serão exibidos os catálogos,
+detalhes, calendários e ferramentas.
+
+==================================================
+5. HOME PAGE
+==================================================
+
+Criar uma página inicial visualmente impressionante.
+
+Adicionar:
+
+HERO SECTION
+
+Título:
+"Welcome to Stardew Valley Wiki"
+
+Subtítulo:
+"Everything you need to know about Pelican Town."
+
+Adicionar campo de pesquisa em destaque.
+
+CATEGORIAS
+
+Criar cards para:
+
+Crops
+Fish
+Villagers
+Animals
+Mining
+Cooking
+Community Center
+Calendar
+
+Cada card deve possuir:
+
+- Ícone
+- Nome
+- Pequena descrição
+- Interação ao clicar
+
+SEASON EXPLORER
+
+Criar seletor:
+
+Spring | Summer | Fall | Winter
+
+Ao selecionar uma estação, mostrar:
+
+- Plantações disponíveis
+- Peixes disponíveis
+- Eventos
+- Aniversários
+- Itens sazonais
+
+POPULAR DISCOVERIES
+
+Mostrar conteúdos em destaque.
+
+FAVORITES
+
+Mostrar itens favoritos salvos pelo usuário.
+
+==================================================
+6. SISTEMA DE NAVEGAÇÃO
+==================================================
+
+Implementar navegação SPA utilizando JavaScript.
+
+Não recarregar a página ao trocar de seção.
+
+Criar funções reutilizáveis para:
+
+- Renderizar páginas
+- Renderizar cards
+- Renderizar detalhes
+- Aplicar filtros
+- Executar pesquisas
+- Navegar entre categorias
+
+Utilizar event delegation quando apropriado.
+
+Evitar duplicação desnecessária de código.
+
+Adicionar breadcrumbs.
+
+Permitir retornar à página anterior.
+
+==================================================
+7. BANCO DE DADOS INTERNO
+==================================================
+
+TODOS OS DADOS DEVEM ESTAR NO PRÓPRIO HTML.
+
+Criar objetos JavaScript estruturados.
+
+Exemplo:
+
+const GAME_DATA = {
+
+  crops: [],
+
+  fish: [],
+
+  villagers: [],
+
+  animals: [],
+
+  recipes: [],
+
+  crafting: [],
+
+  minerals: [],
+
+  monsters: [],
+
+  bundles: [],
+
+  events: [],
+
+  locations: [],
+
+  quests: [],
+
+  items: []
+
+};
+
+Cada registro deve possuir um identificador único.
+
+Criar relacionamentos entre registros por ID.
+
+Exemplo:
+
+Um peixe pode estar relacionado a:
+
+- Uma receita
+- Um conjunto do Centro Comunitário
+- Um personagem
+- Uma localização
+
+Os dados devem ser consistentes.
+
+Não inventar informações do jogo.
+
+Utilizar informações verificáveis da versão 1.6.
+
+Caso não seja possível confirmar algum dado,
+não criar informações fictícias.
+
+IMPORTANTE:
+
+A exigência de arquivo único não significa
+que o banco de dados deve ser reduzido.
+
+Incluir a maior quantidade possível de registros
+corretos e relevantes.
+
+Organizar os dados internamente por categorias,
+com comentários para facilitar manutenção.
+
+==================================================
+8. CATÁLOGO DE PLANTAÇÕES
+==================================================
+
+Criar catálogo interativo com:
+
+- Nome
+- Ícone
+- Estação
+- Preço da semente
+- Preço de venda
+- Tempo de crescimento
+- Regeneração
+- Local de compra
+- Utilizações
+
+Adicionar filtros:
+
+- Estação
+- Tempo de crescimento
+- Regenerável
+- Tipo
+
+Adicionar ordenação por:
+
+- Nome
+- Preço
+- Crescimento
+- Rentabilidade
+
+Criar calculadora de lucro.
+
+Entradas:
+
+- Plantação
+- Quantidade de sementes
+- Dia do plantio
+- Estação
+
+Resultados:
+
+- Investimento
+- Número de colheitas
+- Receita estimada
+- Lucro estimado
+
+Considerar as regras reais de crescimento
+e regeneração do jogo.
+
+==================================================
+9. CATÁLOGO DE PESCA
+==================================================
+
+Criar catálogo completo de peixes.
+
+Cada peixe deve possuir:
+
+- Nome
+- Imagem ou ícone
+- Estação
+- Localização
+- Horário
+- Clima
+- Preço
+- Dificuldade
+- Utilizações
+- Requisitos especiais
+
+Adicionar filtros combinados.
+
+Criar ferramenta:
+
+FISH FINDER
+
+O usuário seleciona:
+
+- Estação
+- Horário
+- Clima
+- Localização
+
+O sistema mostra os peixes disponíveis
+nas condições selecionadas.
+
+Adicionar botão para abrir detalhes do peixe.
+
+==================================================
+10. PERSONAGENS E PRESENTES
+==================================================
+
+Criar catálogo de personagens.
+
+Cada personagem deve possuir:
+
+- Nome
+- Retrato ou ícone
+- Aniversário
+- Localização
+- Presentes favoritos
+- Presentes apreciados
+- Presentes neutros
+- Presentes rejeitados
+- Eventos de coração
+- Informações adicionais
+
+Criar ferramenta:
+
+GIFT FINDER
+
+Permitir:
+
+1. Selecionar um personagem.
+2. Visualizar seus presentes favoritos.
+
+OU
+
+1. Selecionar um item.
+2. Descobrir quais personagens gostam dele.
+
+Implementar pesquisa e filtros.
+
+==================================================
+11. CENTRO COMUNITÁRIO
+==================================================
+
+Criar seção completa do Centro Comunitário.
+
+Organizar por salas:
+
+- Crafts Room
+- Pantry
+- Fish Tank
+- Boiler Room
+- Bulletin Board
+- Vault
+
+Cada sala deve possuir seus conjuntos.
+
+Cada conjunto deve mostrar:
+
+- Nome
+- Itens necessários
+- Quantidades
+- Como obter
+- Estações
+- Recompensas
+
+Adicionar checkboxes para marcar progresso.
+
+Mostrar:
+
+- Progresso por conjunto
+- Progresso por sala
+- Progresso total
+
+Salvar tudo em localStorage.
+
+Criar alertas para itens sazonais.
+
+Não misturar conjuntos padrão com conjuntos remixados.
+
+==================================================
+12. CALENDÁRIO INTERATIVO
+==================================================
+
+Criar calendário para as quatro estações.
+
+Cada estação possui 28 dias.
+
+Layout em grade com sete dias por semana.
+
+Mostrar:
+
+- Aniversários
+- Festivais
+- Eventos
+
+Ao clicar em um dia:
+
+Abrir painel detalhado.
+
+Permitir navegar entre estações.
+
+Adicionar filtros.
+
+Utilizar cores e ícones para identificar eventos.
+
+==================================================
+13. DEMAIS CATÁLOGOS
+==================================================
+
+Implementar também:
+
+ANIMAIS
+
+Informações sobre compra, construções,
+produtos e cuidados.
+
+MINERAÇÃO
+
+Minérios, gemas, geodos e localizações.
+
+COMBATE
+
+Monstros, armas, anéis, botas e equipamentos.
+
+RECEITAS
+
+Ingredientes, desbloqueios e resultados.
+
+ARTESANATO
+
+Materiais, máquinas e produtos.
+
+LOCAIS
+
+Áreas do mapa, atividades e requisitos.
+
+MISSÕES
+
+Objetivos, requisitos e recompensas.
+
+GINGER ISLAND
+
+Áreas, desbloqueios, recursos e atividades.
+
+VERSION 1.6
+
+Novos conteúdos e mecânicas da atualização.
+
+Todos os catálogos devem compartilhar
+o mesmo sistema de cards, filtros e detalhes.
+
+==================================================
+14. PÁGINAS DE DETALHES
+==================================================
+
+Cada item deve possuir uma visualização detalhada.
+
+Ao clicar em um card, abrir a página do item.
+
+Exibir:
+
+- Nome
+- Ícone ou imagem
+- Categoria
+- Descrição
+- Informações principais
+- Como obter
+- Onde encontrar
+- Quando encontrar
+- Utilizações
+- Conteúdos relacionados
+- Botão de favorito
+
+Criar links internos entre registros.
+
+Exemplo:
+
+Ao consultar um ingrediente de receita,
+permitir abrir sua página.
+
+Ao consultar um peixe necessário no
+Centro Comunitário, mostrar o conjunto relacionado.
+
+==================================================
+15. PESQUISA GLOBAL
+==================================================
+
+Implementar pesquisa em todos os catálogos.
+
+A pesquisa deve:
+
+- Funcionar em tempo real
+- Aceitar termos parciais
+- Ignorar maiúsculas/minúsculas
+- Exibir sugestões
+- Mostrar categorias
+- Permitir abrir resultados
+
+Criar estado vazio quando não houver resultados.
+
+A pesquisa deve consultar os dados reais
+armazenados no JavaScript.
+
+==================================================
+16. FAVORITOS
+==================================================
+
+Permitir favoritar qualquer registro.
+
+Salvar favoritos em localStorage.
+
+Criar página com todos os favoritos.
+
+Permitir remover favoritos.
+
+Os dados devem continuar disponíveis
+após fechar e reabrir o navegador,
+respeitando as limitações do armazenamento local.
+
+==================================================
+17. SISTEMA DE SPOILERS
+==================================================
+
+Criar três níveis:
+
+BEGINNER
+EXPLORER
+COMPLETE
+
+BEGINNER:
+
+Mostrar informações básicas.
+
+EXPLORER:
+
+Mostrar informações intermediárias,
+ocultando grandes revelações.
+
+COMPLETE:
+
+Mostrar todas as informações.
+
+Criar configurações para alterar o nível.
+
+Os conteúdos precisam possuir metadados
+que indiquem seu nível de spoiler.
+
+Não ocultar informações arbitrariamente.
+
+==================================================
+18. FUNCIONALIDADES EXTRAS
+==================================================
+
+Adicionar:
+
+- Dark Mode
+- Light Mode
+- Random Discovery
+- Tooltips
+- Breadcrumbs
+- Favoritos
+- Filtros combinados
+- Ordenação
+- Estados vazios
+- Mensagens de erro
+- Animações suaves
+- Layout responsivo
+
+Todas as funcionalidades devem funcionar.
+
+Não criar botões decorativos.
+
+==================================================
+19. PERSISTÊNCIA LOCAL
+==================================================
+
+Utilizar localStorage para:
+
+- Favoritos
+- Progresso do Centro Comunitário
+- Preferência de tema
+- Preferência de estação
+- Configuração de spoilers
+
+Criar funções centralizadas para:
+
+saveData()
+loadData()
+resetData()
+
+Validar dados recuperados.
+
+Tratar erros de armazenamento.
+
+Adicionar opção de exportar e importar
+preferências e progresso em JSON.
+
+Não depender de armazenamento externo.
+
+==================================================
+20. RESPONSIVIDADE
+==================================================
+
+A aplicação deve funcionar em:
+
+Desktop
+Notebook
+Tablet
+Smartphone
+
+No desktop:
+
+Sidebar lateral fixa ou recolhível.
+
+No mobile:
+
+Menu compacto com botão de abertura.
+
+Cards devem se reorganizar automaticamente.
+
+Evitar rolagem horizontal.
+
+Garantir boa legibilidade.
+
+==================================================
+21. PERFORMANCE
+==================================================
+
+Como toda a aplicação estará em um único HTML,
+a otimização é essencial.
+
+Implementar:
+
+- Renderização dinâmica
+- Reutilização de componentes
+- Event delegation
+- Debounce na pesquisa
+- Paginação ou carregamento progressivo
+- Cache de elementos quando apropriado
+
+Não renderizar milhares de elementos
+simultaneamente sem necessidade.
+
+Evitar bibliotecas pesadas.
+
+Minimizar repetição de código.
+
+==================================================
+22. REGRAS DE QUALIDADE
+==================================================
+
+OBRIGATÓRIO:
+
+1. Entregar um único arquivo index.html.
+
+2. Incluir CSS dentro de <style>.
+
+3. Incluir JavaScript dentro de <script>.
+
+4. Incorporar os dados ao próprio arquivo.
+
+5. Garantir funcionamento offline.
+
+6. Não utilizar dependências externas obrigatórias.
+
+7. Não criar botões sem funcionalidade.
+
+8. Não criar filtros fictícios.
+
+9. Não criar páginas vazias.
+
+10. Não inventar dados do jogo.
+
+11. Implementar tratamento de erros.
+
+12. Garantir navegação funcional.
+
+13. Testar pesquisa e filtros.
+
+14. Testar persistência local.
+
+15. Garantir compatibilidade com Safari,
+Chrome e Edge.
+
+16. Preservar todas as funcionalidades
+durante futuras expansões.
+
+17. Não substituir funcionalidades existentes
+por versões simplificadas.
+
+18. Não remover dados para reduzir o tamanho
+do arquivo sem autorização.
+
+==================================================
+23. ESTRATÉGIA DE DESENVOLVIMENTO
+==================================================
+
+O projeto deve ser construído progressivamente,
+mas sempre mantendo um único arquivo HTML.
+
+VERSÃO 1
+
+Criar:
+
+- Layout completo
+- Sidebar
+- Header
+- Home
+- Navegação
+- Pesquisa
+- Sistema de cards
+- Sistema de detalhes
+- Estrutura dos bancos de dados
+
+VERSÃO 2
+
+Expandir:
+
+- Plantações
+- Pesca
+- Personagens
+- Presentes
+- Calendário
+
+VERSÃO 3
+
+Expandir:
+
+- Centro Comunitário
+- Animais
+- Mineração
+- Receitas
+- Artesanato
+
+VERSÃO 4
+
+Expandir:
+
+- Combate
+- Locais
+- Missões
+- Ginger Island
+- Version 1.6
+
+VERSÃO 5
+
+Implementar:
+
+- Calculadoras
+- Favoritos
+- Persistência
+- Spoilers
+- Ferramentas avançadas
+- Otimizações
+
+IMPORTANTE:
+
+Cada versão deve ser um HTML COMPLETO E FUNCIONAL.
+
+Nunca entregar apenas trechos de código.
+
+Nunca solicitar que o usuário copie
+funções manualmente para o arquivo anterior.
+
+A cada atualização, entregar um novo index.html
+contendo todas as funcionalidades anteriores
+mais as novas funcionalidades.
+
+Não remover módulos existentes.
+
+Não quebrar funcionalidades anteriores.
+
+==================================================
+24. TESTES OBRIGATÓRIOS
+==================================================
+
+Antes de entregar cada versão:
+
+Verificar:
+
+[ ] HTML válido
+[ ] CSS funcional
+[ ] JavaScript sem erros
+[ ] Navegação funcionando
+[ ] Todos os menus funcionando
+[ ] Pesquisa funcionando
+[ ] Filtros funcionando
+[ ] Cards abrindo detalhes
+[ ] Favoritos funcionando, quando implementados
+[ ] localStorage funcionando
+[ ] Calendário funcionando, quando implementado
+[ ] Layout responsivo
+[ ] Compatibilidade offline
+[ ] Ausência de dependências externas
+[ ] Funcionalidades anteriores preservadas
+
+Não afirmar que um teste foi executado
+se não houver ambiente disponível para realizá-lo.
+
+==================================================
+25. ENTREGA FINAL
+==================================================
+
+Entregar o arquivo:
+
+index.html
+
+O arquivo deve conter a aplicação completa.
+
+Não entregar apenas explicações ou pseudocódigo.
+
+Não entregar arquivos CSS ou JavaScript separados.
+
+Não entregar um projeto que dependa de instalação.
+
+O resultado deve ser uma aplicação pronta para abrir
+diretamente no navegador.
+
+Se o ambiente permitir gerar arquivos,
+fornecer o HTML para download.
+
+Caso não permita, fornecer o código completo
+em um único bloco.
+
+Não truncar o código.
+
+Se houver limite de tamanho, implementar uma versão
+funcional com conteúdo verificado e identificar
+claramente os módulos ainda pendentes.
+
+Não afirmar que a Wiki está completa enquanto
+houver conteúdo ou funcionalidades pendentes.
+
+==================================================
+INSTRUÇÃO FINAL
+==================================================
+
+Comece desenvolvendo a VERSÃO 1.
+
+Priorize:
+
+1. Design visual excepcional.
+2. Navegação fluida.
+3. Arquitetura escalável.
+4. Componentes reutilizáveis.
+5. Banco de dados estruturado.
+6. Compatibilidade offline.
+7. Experiência intuitiva.
+
+Entregue o arquivo index.html funcional.
+
+Lembre-se:
+
+TODO O PROJETO DEVE EXISTIR DENTRO
+DE UM ÚNICO ARQUIVO HTML.
